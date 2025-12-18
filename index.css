@@ -1,0 +1,181 @@
+html, body {
+    margin: 0;
+    height: 100%;
+    font-family: 'Segoe UI', 'Trebuchet MS', Arial, sans-serif;
+    font-size: 10pt;
+    background: #f8fafc;
+}
+
+/* REMOVE FOCUS OUTLINE */
+:focus {
+    outline: none;
+}
+
+/* MAIN SECTION */
+section {
+    height: 100%;
+    background: linear-gradient(135deg, #1e293b, #334155);
+    color: #e5e7eb;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+/* LEFT PANEL */
+section .leftPanel {
+    width: 420px;
+}
+
+section .leftPanel h1 {
+    font-size: 40pt;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+section .leftPanel p {
+    font-size: 14.5pt;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+/* RIGHT PANEL (LOGIN CARD) */
+section .rightPanel {
+    background: #ffffff;
+    color: #111827;
+    width: 360px;
+    min-height: 360px;
+    border-radius: 16px;
+    padding: 22px;
+
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.25);
+}
+
+/* INPUT LABELS */
+section .rightPanel .caption {
+    margin-top: 14px;
+    font-size: 9.5pt;
+    font-weight: 600;
+    color: #374151;
+}
+
+/* INPUT FIELDS */
+section .rightPanel input {
+    height: 38px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 0 10px;
+    font-size: 10pt;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+section .rightPanel input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15);
+}
+
+/* FORGOT PASSWORD */
+section .rightPanel .fpassword {
+    margin-top: 8px;
+    text-align: right;
+    font-size: 9pt;
+}
+
+section .rightPanel .fpassword span,
+section .rightPanel .signup span {
+    color: #3b82f6;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+section .rightPanel .fpassword span:hover,
+section .rightPanel .signup span:hover {
+    text-decoration: underline;
+}
+
+/* BUTTON */
+section .rightPanel button {
+    height: 44px;
+    border: none;
+    border-radius: 10px;
+    background: #1e293b;
+    color: #ffffff;
+    font-size: 10.5pt;
+    font-weight: 600;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+}
+
+section .rightPanel button:hover {
+    background: #111827;
+    transform: translateY(-1px);
+}
+
+/* SIGNUP */
+section .rightPanel .signup {
+    margin-top: auto;
+    text-align: center;
+    font-size: 9.5pt;
+}
+
+/* POPUP */
+.popup {
+    background: rgba(0, 0, 0, 0.45);
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: none;
+}
+
+.popup.show {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* POPUP PANEL */
+.popup .panel {
+    width: 360px;
+    min-height: 460px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 22px;
+    animation: fadeIn 0.5s ease;
+}
+
+/* POPUP INPUT GROUP */
+.popup .panel .input-group legend {
+    margin-top: 12px;
+    font-size: 9.5pt;
+    font-weight: 600;
+    color: #374151;
+}
+
+.popup .panel .input-group input {
+    height: 34px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    padding: 0 8px;
+}
+
+.popup .panel .input-group button {
+    margin-top: 18px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background: #1e293b;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.97); }
+    to   { opacity: 1; transform: scale(1); }
+}
